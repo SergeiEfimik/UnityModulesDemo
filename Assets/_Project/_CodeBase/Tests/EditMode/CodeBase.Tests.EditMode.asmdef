@@ -1,0 +1,27 @@
+{
+    "name": "CodeBase.Tests.EditMode",
+    "rootNamespace": "CodeBase.Tests.EditMode",
+    "references": [
+        "Unity.Splines",
+        "UnityEditor.TestRunner",
+        "UnityEngine.TestRunner",
+        "R3.Unity",
+        "Modules",
+        "CodeBase.Editor",
+        "CodeBase.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll",
+        "R3.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

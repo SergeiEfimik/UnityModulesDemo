@@ -1,0 +1,22 @@
+{
+    "name": "Modules.AssetManagement.Editor",
+    "rootNamespace": "Modules.AssetManagement.Editor",
+    "references": [
+        "Modules.Util",
+        "Modules.AssetManagement",
+        "Unity.Addressables",
+        "Unity.Addressables.Editor",
+        "Unity.ResourceManager"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

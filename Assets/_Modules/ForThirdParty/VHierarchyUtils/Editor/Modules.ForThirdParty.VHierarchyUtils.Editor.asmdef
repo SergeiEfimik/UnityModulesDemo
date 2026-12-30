@@ -1,0 +1,22 @@
+{
+    "name": "Modules.ForThirdParty.VHierarchyUtils.Editor",
+    "rootNamespace": "Modules.ForThirdParty.VHierarchyUtils.Editor",
+    "references": [
+        "Unity.Splines",
+        "Unity.TextMeshPro",
+        "VHierarchy"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "VHIERARCHY"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,26 @@
+{
+    "name": "CodeBase.Editor",
+    "rootNamespace": "CodeBase.Editor",
+    "references": [
+        "Unity.Burst",
+        "Unity.Collections",
+        "Unity.Mathematics",
+        "Unity.TextMeshPro",
+        "sc.splines.spawning.runtime",
+        "VHierarchy",
+        "Modules.Tools.Editor",
+        "CodeBase.Runtime",
+        "CodeBase.Shared"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

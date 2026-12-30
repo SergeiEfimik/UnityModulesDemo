@@ -1,0 +1,16 @@
+{
+    "name": "Modules.BuildPipeline.Editor",
+    "rootNamespace": "Modules.BuildPipeline.Editor",
+    "references": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

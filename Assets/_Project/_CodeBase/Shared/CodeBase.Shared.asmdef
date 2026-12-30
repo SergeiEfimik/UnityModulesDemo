@@ -1,0 +1,17 @@
+{
+    "name": "CodeBase.Shared",
+    "rootNamespace": "CodeBase.Shared",
+    "references": [
+        "Unity.TextMeshPro",
+        "Modules"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
